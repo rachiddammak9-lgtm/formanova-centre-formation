@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Préinscrivez-vous à une formation FormaNova.">
+  <title>Préinscription — FormaNova</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/inscription.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Passer au contenu</a>
+  <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="FormaNova, accueil"><img src="images/logo.svg" alt=""><span>FormaNova</span></a><nav class="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="formations.html">Formations</a><a href="certifications.html">Certifications</a><a href="index.html#contact">Contact</a><a class="nav-cta active" aria-current="page" href="inscription.html">Préinscription <span aria-hidden="true">↗</span></a></nav></div></header>
+  <main id="main-content">
+    <section class="page-hero page-hero-enroll"><div class="container"><p class="eyebrow"><a href="index.html">Accueil</a> <span aria-hidden="true">/</span> Préinscription</p><h1>Faites le premier<br><span>pas aujourd'hui.</span></h1><p>Partagez vos coordonnées et choisissez la formation qui vous intéresse.</p></div><div class="page-hero-mark" aria-hidden="true">↗</div></section>
+    <section class="section container form-section"><div class="form-intro"><p class="eyebrow">On vous écoute</p><h2>Votre préinscription</h2><p>Les champs marqués d'un astérisque sont obligatoires. Ce formulaire est une démonstration pédagogique et n'envoie pas de données à un serveur.</p><div class="form-note"><span>i</span><p>Après validation, un message de confirmation s'affichera ici.</p></div></div>
+      <div class="form-card"><div id="form-message" class="form-message" role="status" aria-live="polite" hidden></div><form id="registration-form" novalidate>
+        <div class="form-row"><div class="form-field"><label for="first-name">Prénom <span>*</span></label><input id="first-name" name="firstName" type="text" autocomplete="given-name" required><small class="field-error" id="first-name-error"></small></div><div class="form-field"><label for="last-name">Nom <span>*</span></label><input id="last-name" name="lastName" type="text" autocomplete="family-name" required><small class="field-error" id="last-name-error"></small></div></div>
+        <div class="form-field"><label for="email">Adresse e-mail <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required><small class="field-error" id="email-error"></small></div>
+        <div class="form-field"><label for="phone">Téléphone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Optionnel"></div>
+        <div class="form-field"><label for="training-choice">Formation souhaitée <span>*</span></label><select id="training-choice" name="training" required><option value="">Choisissez une formation</option><option value="Développement web">Développement web — 450 TND</option><option value="UI/UX Design">UI/UX Design — 380 TND</option><option value="Initiation à la data">Initiation à la data — 420 TND</option><option value="Marketing digital">Marketing digital — 350 TND</option><option value="JavaScript essentiel">JavaScript essentiel — 400 TND</option><option value="Maquettes avec Figma">Maquettes avec Figma — 300 TND</option></select><small class="field-error" id="training-error"></small><small class="selection-note" id="selection-note"></small></div>
+        <label class="checkbox-field"><input id="contact-consent" name="contactConsent" type="checkbox" required><span>Je confirme que les informations saisies sont exactes. <b>*</b></span></label><small class="field-error" id="consent-error"></small>
+        <button class="button button-primary form-submit" type="submit">Valider ma préinscription <span aria-hidden="true">→</span></button><p class="form-footnote">Aucune donnée n'est enregistrée ni envoyée.</p>
+      </form></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><a class="brand brand-footer" href="index.html"><img src="images/logo.svg" alt=""><span>FormaNova</span></a><p>Des compétences concrètes pour avancer dans le numérique.</p><nav aria-label="Navigation de pied de page"><a href="formations.html">Formations</a><a href="certifications.html">Certifications</a><a href="inscription.html">Préinscription</a><a href="index.html#contact">Contact</a></nav><div class="footer-contact"><a href="mailto:contact@formanova.tn">contact@formanova.tn</a><a href="tel:25200817">25 200 817</a></div></div><div class="container footer-bottom"><span>© 2026 FormaNova</span><span>Projet pédagogique — HTML5, CSS3 & JavaScript natif</span></div></footer>
+</body>
+</html>
