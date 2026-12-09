@@ -3,32 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Parcourez les formations FormaNova, filtrez par domaine et composez votre sélection.">
-  <title>Formations — FormaNova</title>
-  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <title>FormaNova - Formations</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/formations.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Passer au contenu</a>
-  <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="FormaNova, accueil"><img src="images/logo.svg" alt=""><span>FormaNova</span></a><nav class="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a class="active" aria-current="page" href="formations.html">Formations</a><a href="certifications.html">Certifications</a><a href="index.html#contact">Contact</a><a class="nav-cta" href="inscription.html">Préinscription <span aria-hidden="true">↗</span></a></nav></div></header>
-  <main id="main-content">
-    <section class="page-hero"><div class="container"><p class="eyebrow"><a href="index.html">Accueil</a> <span aria-hidden="true">/</span> Formations</p><h1>Des compétences<br><span>qui ouvrent des portes.</span></h1><p>Explorez nos parcours, comparez les formats et composez une sélection adaptée à vos objectifs.</p></div><div class="page-hero-mark" aria-hidden="true">✳</div></section>
-    <section class="section container courses-section">
-      <div class="section-heading"><div><p class="eyebrow">À vous de choisir</p><h2>Nos formations</h2></div><p class="muted">Cliquez sur « Détails » pour en savoir plus.</p></div>
-      <div class="filter-row"><div class="filter-controls"><label for="domain-filter">Filtrer par domaine</label><select id="domain-filter"><option value="all">Tous les domaines</option><option value="developpement">Développement</option><option value="design">Design</option><option value="data">Data</option><option value="marketing">Marketing</option></select></div><p id="results-count" class="results-count" aria-live="polite"></p></div>
-      <div class="course-grid course-grid-page" id="course-list">
-        <article class="course-card course-item" data-domain="developpement" data-id="web" data-title="Développement web" data-price="450" data-duration="6 semaines" data-level="Débutant"><div class="course-art art-code"><span class="art-symbol">&lt;/&gt;</span><span class="art-tag">DÉVELOPPEMENT</span></div><div class="course-content"><p class="course-kicker">Parcours débutant</p><h3>Développement web</h3><p>Créez vos premières pages avec HTML, CSS et JavaScript.</p><div class="course-meta"><span>◷ 6 semaines</span><strong>450 TND</strong></div><div class="course-actions"><button class="button button-outline details-button" type="button">Détails</button><button class="button button-primary add-button" type="button">Ajouter <span aria-hidden="true">＋</span></button></div></div></article>
-        <article class="course-card course-item" data-domain="design" data-id="uiux" data-title="UI/UX Design" data-price="380" data-duration="4 semaines" data-level="Débutant"><div class="course-art art-design"><span class="art-symbol">◈</span><span class="art-tag">DESIGN</span></div><div class="course-content"><p class="course-kicker">Parcours créatif</p><h3>UI/UX Design</h3><p>Apprenez à penser et concevoir des interfaces accessibles.</p><div class="course-meta"><span>◷ 4 semaines</span><strong>380 TND</strong></div><div class="course-actions"><button class="button button-outline details-button" type="button">Détails</button><button class="button button-primary add-button" type="button">Ajouter <span aria-hidden="true">＋</span></button></div></div></article>
-        <article class="course-card course-item" data-domain="data" data-id="data" data-title="Initiation à la data" data-price="420" data-duration="5 semaines" data-level="Débutant"><div class="course-art art-data"><span class="art-symbol">⌁</span><span class="art-tag">DATA</span></div><div class="course-content"><p class="course-kicker">Parcours analytique</p><h3>Initiation à la data</h3><p>Organisez des données et apprenez à en tirer des conclusions.</p><div class="course-meta"><span>◷ 5 semaines</span><strong>420 TND</strong></div><div class="course-actions"><button class="button button-outline details-button" type="button">Détails</button><button class="button button-primary add-button" type="button">Ajouter <span aria-hidden="true">＋</span></button></div></div></article>
-        <article class="course-card course-item" data-domain="marketing" data-id="digital" data-title="Marketing digital" data-price="350" data-duration="3 semaines" data-level="Débutant"><div class="course-art art-marketing"><span class="art-symbol">↗</span><span class="art-tag">MARKETING</span></div><div class="course-content"><p class="course-kicker">Parcours communication</p><h3>Marketing digital</h3><p>Découvrez les canaux numériques et les bases de la stratégie.</p><div class="course-meta"><span>◷ 3 semaines</span><strong>350 TND</strong></div><div class="course-actions"><button class="button button-outline details-button" type="button">Détails</button><button class="button button-primary add-button" type="button">Ajouter <span aria-hidden="true">＋</span></button></div></div></article>
-        <article class="course-card course-item" data-domain="developpement" data-id="javascript" data-title="JavaScript essentiel" data-price="400" data-duration="4 semaines" data-level="Intermédiaire"><div class="course-art art-code"><span class="art-symbol">JS</span><span class="art-tag">DÉVELOPPEMENT</span></div><div class="course-content"><p class="course-kicker">Parcours intermédiaire</p><h3>JavaScript essentiel</h3><p>Ajoutez des interactions et rendez vos pages web dynamiques.</p><div class="course-meta"><span>◷ 4 semaines</span><strong>400 TND</strong></div><div class="course-actions"><button class="button button-outline details-button" type="button">Détails</button><button class="button button-primary add-button" type="button">Ajouter <span aria-hidden="true">＋</span></button></div></div></article>
-        <article class="course-card course-item" data-domain="design" data-id="figma" data-title="Maquettes avec Figma" data-price="300" data-duration="2 semaines" data-level="Débutant"><div class="course-art art-design"><span class="art-symbol">✧</span><span class="art-tag">DESIGN</span></div><div class="course-content"><p class="course-kicker">Atelier pratique</p><h3>Maquettes avec Figma</h3><p>Structurez une idée et réalisez une maquette interactive.</p><div class="course-meta"><span>◷ 2 semaines</span><strong>300 TND</strong></div><div class="course-actions"><button class="button button-outline details-button" type="button">Détails</button><button class="button button-primary add-button" type="button">Ajouter <span aria-hidden="true">＋</span></button></div></div></article>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">FormaNova</a>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a class="active" href="formations.html">Formations</a>
+        <a href="certifications.html">Certifications</a>
+        <a class="button" href="inscription.html">Préinscription</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>Nos formations</h1>
+        <p>Filtrez les formations par domaine et composez votre sélection.</p>
       </div>
     </section>
-    <section class="selection-section"><div class="container selection-layout"><div><p class="eyebrow">Votre sélection</p><h2>Composez votre parcours.</h2><p>Ajoutez une ou plusieurs formations pour voir le coût total estimé.</p></div><div class="selection-panel"><div class="selection-panel-head"><h3>Formations choisies</h3><span id="selection-count" class="count-badge">0</span></div><ul id="selection-list" class="selection-list"><li class="empty-selection">Aucune formation sélectionnée pour le moment.</li></ul><div class="selection-total"><span>Coût total estimé</span><strong id="selection-total">0 TND</strong></div><a id="enroll-link" class="button button-primary selection-cta" href="inscription.html">Continuer vers la préinscription <span aria-hidden="true">→</span></a><button id="clear-selection" class="clear-button" type="button" disabled>Effacer ma sélection</button></div></div></section>
-    <div id="course-dialog" class="dialog-backdrop" hidden><section class="course-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title"><button id="dialog-close" class="dialog-close" type="button" aria-label="Fermer">×</button><p id="dialog-kicker" class="eyebrow">Détails du parcours</p><h2 id="dialog-title"></h2><div class="dialog-facts"><span id="dialog-duration"></span><span id="dialog-level"></span><strong id="dialog-price"></strong></div><p id="dialog-description"></p><button id="dialog-add" class="button button-primary" type="button">Ajouter à ma sélection <span aria-hidden="true">＋</span></button></section></div>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter">
+          <label for="domain-filter">Domaine :</label>
+          <select id="domain-filter">
+            <option value="all">Tous les domaines</option>
+            <option value="developpement">Développement</option>
+            <option value="design">Design</option>
+            <option value="data">Data</option>
+            <option value="marketing">Marketing</option>
+          </select>
+        </div>
+
+        <div class="grid course-grid" id="course-list">
+          <article class="card course" data-id="web" data-title="Développement web" data-price="450" data-domain="developpement">
+            <span class="tag">Développement</span>
+            <h3>Développement web</h3>
+            <p>Apprendre HTML, CSS et JavaScript.</p>
+            <div class="meta"><span>6 semaines</span><strong>450 TND</strong></div>
+            <button class="button add-button" type="button">Ajouter</button>
+          </article>
+          <article class="card course" data-id="uiux" data-title="UI/UX Design" data-price="380" data-domain="design">
+            <span class="tag">Design</span>
+            <h3>UI/UX Design</h3>
+            <p>Créer des interfaces simples et accessibles.</p>
+            <div class="meta"><span>4 semaines</span><strong>380 TND</strong></div>
+            <button class="button add-button" type="button">Ajouter</button>
+          </article>
+          <article class="card course" data-id="data" data-title="Initiation à la data" data-price="420" data-domain="data">
+            <span class="tag">Data</span>
+            <h3>Initiation à la data</h3>
+            <p>Organiser et analyser des données.</p>
+            <div class="meta"><span>5 semaines</span><strong>420 TND</strong></div>
+            <button class="button add-button" type="button">Ajouter</button>
+          </article>
+          <article class="card course" data-id="digital" data-title="Marketing digital" data-price="350" data-domain="marketing">
+            <span class="tag">Marketing</span>
+            <h3>Marketing digital</h3>
+            <p>Découvrir les bases du marketing en ligne.</p>
+            <div class="meta"><span>3 semaines</span><strong>350 TND</strong></div>
+            <button class="button add-button" type="button">Ajouter</button>
+          </article>
+          <article class="card course" data-id="javascript" data-title="JavaScript essentiel" data-price="400" data-domain="developpement">
+            <span class="tag">Développement</span>
+            <h3>JavaScript essentiel</h3>
+            <p>Ajouter des interactions aux pages web.</p>
+            <div class="meta"><span>4 semaines</span><strong>400 TND</strong></div>
+            <button class="button add-button" type="button">Ajouter</button>
+          </article>
+          <article class="card course" data-id="figma" data-title="Maquettes avec Figma" data-price="300" data-domain="design">
+            <span class="tag">Design</span>
+            <h3>Maquettes avec Figma</h3>
+            <p>Créer une maquette interactive.</p>
+            <div class="meta"><span>2 semaines</span><strong>300 TND</strong></div>
+            <button class="button add-button" type="button">Ajouter</button>
+          </article>
+        </div>
+
+        <div class="selection">
+          <h2>Votre sélection</h2>
+          <ul id="selection-list">
+            <li>Aucune formation sélectionnée.</li>
+          </ul>
+          <div class="selection-actions">
+            <strong id="selection-total">Total : 0 TND</strong>
+            <button class="text-button" id="clear-selection" type="button" disabled>Effacer</button>
+          </div>
+          <a class="button button-full" href="inscription.html">Continuer</a>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="container footer-main"><a class="brand brand-footer" href="index.html"><img src="images/logo.svg" alt=""><span>FormaNova</span></a><p>Des compétences concrètes pour avancer dans le numérique.</p><nav aria-label="Navigation de pied de page"><a href="formations.html">Formations</a><a href="certifications.html">Certifications</a><a href="inscription.html">Préinscription</a><a href="index.html#contact">Contact</a></nav><div class="footer-contact"><a href="mailto:contact@formanova.tn">contact@formanova.tn</a><a href="tel:25200817">25 200 817</a></div></div><div class="container footer-bottom"><span>© 2026 FormaNova</span><span>Projet pédagogique — HTML5, CSS3 & JavaScript natif</span></div></footer>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <strong>FormaNova</strong>
+      <div class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="inscription.html">Préinscription</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

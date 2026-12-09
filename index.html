@@ -3,61 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Découvrez les formations et certifications proposées par FormaNova.">
-  <title>FormaNova — Accueil</title>
-  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <title>FormaNova - Accueil</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Passer au contenu</a>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="index.html" aria-label="FormaNova, accueil"><img src="images/logo.svg" alt=""><span>FormaNova</span></a>
-      <nav class="main-nav" aria-label="Navigation principale">
-        <a class="active" aria-current="page" href="index.html">Accueil</a>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html">FormaNova</a>
+      <nav class="menu" aria-label="Navigation principale">
+        <a class="active" href="index.html">Accueil</a>
         <a href="formations.html">Formations</a>
         <a href="certifications.html">Certifications</a>
-        <a href="#contact">Contact</a>
-        <a class="nav-cta" href="inscription.html">Préinscription <span aria-hidden="true">↗</span></a>
+        <a class="button" href="inscription.html">Préinscription</a>
       </nav>
     </div>
   </header>
 
-  <main id="main-content">
-    <section class="hero container">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-dot"></span> Centre de formation & de certification</p>
-        <h1>Faites grandir vos compétences.<br><span>Construisez la suite.</span></h1>
-        <p class="hero-lead">Des formations pratiques et des certifications reconnues pour vous aider à avancer dans le numérique.</p>
-        <div class="hero-actions"><a class="button button-primary" href="formations.html">Explorer les formations <span aria-hidden="true">→</span></a><a class="text-link" href="certifications.html">Voir les certifications <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-proof"><div class="proof-avatars" aria-hidden="true"><span>IT</span><span>UX</span><span>JS</span></div><p><strong>Apprenez en faisant</strong><br>Des parcours pensés pour la pratique</p></div>
+  <main>
+    <section class="container hero">
+      <div>
+        <h1>Apprendre pour avancer</h1>
+        <p>FormaNova propose des formations simples et pratiques en développement, design, data et marketing.</p>
+        <div class="actions">
+          <a class="button" href="formations.html">Voir les formations</a>
+          <a class="button button-secondary" href="certifications.html">Voir les certifications</a>
+        </div>
       </div>
-      <div class="hero-visual" aria-label="Illustration d'un parcours de formation">
-        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-        <div class="visual-card card-main"><div class="card-topline"><span class="mini-icon purple">&lt;/&gt;</span><span class="status-pill"><i></i> Parcours actif</span></div><p class="visual-label">VOTRE PROCHAINE ÉTAPE</p><h2>Développement<br>web moderne</h2><div class="progress-meta"><span>Progression</span><strong>68%</strong></div><div class="progress-track"><span></span></div><div class="card-bottom"><span>Module 4 sur 6</span><span class="round-arrow">↗</span></div></div>
-        <div class="floating-note note-top"><span class="note-icon">✦</span><span><strong>Apprendre</strong><small>à votre rythme</small></span></div>
-        <div class="floating-note note-bottom"><span class="note-check">✓</span><span><strong>Compétence validée</strong><small>JavaScript — niveau 1</small></span></div>
-        <div class="visual-spark spark-one">✳</div><div class="visual-spark spark-two">✦</div>
-      </div>
-    </section>
-
-    <section class="stats-band"><div class="container stats-grid"><div><strong>100%</strong><span>apprentissage pratique</span></div><div><strong>4 domaines</strong><span>pour choisir votre voie</span></div><div><strong>À votre rythme</strong><span>un parcours qui vous ressemble</span></div></div></section>
-
-    <section class="section container">
-      <div class="section-heading"><div><p class="eyebrow">Choisissez votre parcours</p><h2>Les formations populaires</h2></div><a class="text-link" href="formations.html">Toutes les formations <span aria-hidden="true">→</span></a></div>
-      <div class="course-grid">
-        <article class="course-card"><div class="course-art art-code"><span class="art-symbol">&lt;/&gt;</span><span class="art-tag">DÉVELOPPEMENT</span></div><div class="course-content"><p class="course-kicker">Parcours débutant</p><h3>Développement web</h3><p>Créez vos premières pages et découvrez les bases du web.</p><div class="course-meta"><span>◷ 6 semaines</span><strong>450 TND</strong></div><a class="card-link" href="formations.html">Découvrir <span aria-hidden="true">↗</span></a></div></article>
-        <article class="course-card"><div class="course-art art-design"><span class="art-symbol">◈</span><span class="art-tag">DESIGN</span></div><div class="course-content"><p class="course-kicker">Parcours créatif</p><h3>UI/UX Design</h3><p>Imaginez des interfaces simples, utiles et agréables.</p><div class="course-meta"><span>◷ 4 semaines</span><strong>380 TND</strong></div><a class="card-link" href="formations.html">Découvrir <span aria-hidden="true">↗</span></a></div></article>
-        <article class="course-card"><div class="course-art art-data"><span class="art-symbol">⌁</span><span class="art-tag">DATA</span></div><div class="course-content"><p class="course-kicker">Parcours analytique</p><h3>Initiation à la data</h3><p>Transformez les données en informations faciles à comprendre.</p><div class="course-meta"><span>◷ 5 semaines</span><strong>420 TND</strong></div><a class="card-link" href="formations.html">Découvrir <span aria-hidden="true">↗</span></a></div></article>
+      <div class="hero-box">
+        <strong>Formation du mois</strong>
+        <h2>Développement web</h2>
+        <p>Apprendre les bases HTML, CSS et JavaScript.</p>
+        <div class="progress"><span></span></div>
       </div>
     </section>
 
-    <section class="path-section"><div class="container path-layout"><div><p class="eyebrow">Un parcours qui vous ressemble</p><h2>Apprendre, pratiquer,<br><span>se certifier.</span></h2><p>Choisissez une formation, explorez les certifications préparées et faites le premier pas vers votre prochain objectif.</p><a class="button button-dark" href="certifications.html">Explorer les certifications <span aria-hidden="true">→</span></a></div><div class="path-steps"><article><span>01</span><div><h3>Choisissez une formation</h3><p>Comparez les domaines, durées et tarifs.</p></div></article><article><span>02</span><div><h3>Développez vos compétences</h3><p>Apprenez les bases et mettez-les en pratique.</p></div></article><article><span>03</span><div><h3>Préparez une certification</h3><p>Découvrez les niveaux et conditions d'accès.</p></div></article></div></div></section>
-
-    <section class="cta-section container"><div class="cta-box"><div><p class="eyebrow eyebrow-light">Votre prochain chapitre commence ici</p><h2>Prêt·e à vous lancer ?</h2><p>Envoyez votre préinscription en quelques minutes.</p></div><a class="button button-white" href="inscription.html">Commencer ma préinscription <span aria-hidden="true">→</span></a><span class="cta-decoration" aria-hidden="true">✳</span></div></section>
-    <section class="contact-section container" id="contact"><div class="contact-heading"><p class="eyebrow">Besoin d'informations ?</p><h2>Parlons de votre projet.</h2><p>Notre équipe peut vous renseigner sur les formations et les certifications.</p></div><div class="contact-methods"><a class="contact-method" href="mailto:contact@formanova.tn"><span class="contact-icon" aria-hidden="true">@</span><span><small>Écrivez-nous</small><strong>contact@formanova.tn</strong></span><span class="contact-arrow" aria-hidden="true">↗</span></a><a class="contact-method" href="tel:25200817"><span class="contact-icon contact-phone" aria-hidden="true">☎</span><span><small>Appelez-nous</small><strong>25 200 817</strong></span><span class="contact-arrow" aria-hidden="true">↗</span></a></div></section>
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Formations populaires</h2>
+          <p>Choisissez un parcours adapté à votre niveau.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <span class="tag">Développement</span>
+            <h3>Développement web</h3>
+            <p>Créer vos premières pages avec HTML, CSS et JavaScript.</p>
+            <div class="meta"><span>6 semaines</span><strong>450 TND</strong></div>
+          </article>
+          <article class="card">
+            <span class="tag">Design</span>
+            <h3>UI/UX Design</h3>
+            <p>Concevoir des interfaces claires et faciles à utiliser.</p>
+            <div class="meta"><span>4 semaines</span><strong>380 TND</strong></div>
+          </article>
+          <article class="card">
+            <span class="tag">Data</span>
+            <h3>Initiation à la data</h3>
+            <p>Organiser des données et comprendre les résultats.</p>
+            <div class="meta"><span>5 semaines</span><strong>420 TND</strong></div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-main"><a class="brand brand-footer" href="index.html"><img src="images/logo.svg" alt=""><span>FormaNova</span></a><p>Des compétences concrètes pour avancer dans le numérique.</p><nav aria-label="Navigation de pied de page"><a href="formations.html">Formations</a><a href="certifications.html">Certifications</a><a href="inscription.html">Préinscription</a><a href="#contact">Contact</a></nav><div class="footer-contact"><a href="mailto:contact@formanova.tn">contact@formanova.tn</a><a href="tel:25200817">25 200 817</a></div></div><div class="container footer-bottom"><span>© 2026 FormaNova</span><span>Projet pédagogique — HTML5, CSS3 & JavaScript natif</span></div></footer>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <strong>FormaNova</strong>
+      <div class="footer-links">
+        <a href="formations.html">Formations</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="inscription.html">Préinscription</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
